@@ -1,0 +1,12 @@
+what is Pytest?
+Pytest-Python Testing Framework
+
+Used to test Python applications automatically
+ 
+ we need to verify:
+ 1. is the API running?
+ 2. is the prediction endpoint working?
+ 3. Does it accept valid input?
+ 4. Does it reject invalid input?
+ 5. is the model loaded correctly?
+ 
